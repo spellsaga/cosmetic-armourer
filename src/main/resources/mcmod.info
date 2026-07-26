@@ -1,0 +1,18 @@
+[
+{
+  "modid": "cosmeticarmourer",
+  "name": "Cosmetic Armourer",
+  "description": "Cosmetic Armor button to open Armourer's Workshop Wardrobe",
+  "version": "1.0.0",
+  "mcversion": "1.12.2",
+  "url": "https://modrinth.com/mod/cosmetic-armourer",
+  "updateUrl": "",
+  "authorList": ["Revyiel"],
+  "credits": "izuminya",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
+
+
